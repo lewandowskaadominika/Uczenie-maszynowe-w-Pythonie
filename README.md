@@ -1,4 +1,4 @@
-# Przewidywanie ryzyka długotrwałego pobytu zwierząt w schronisku
+# Przewidywanie ryzyka długotrwałego pobytu zwierząt w schroniskach z wykorzystaniem algorytmów uczenia maszynowego
 
 Projekt na zajęcia z przedmiotu Uczenie maszynowe w Pythonie (Politechnika Gdańska, 2026).
 
